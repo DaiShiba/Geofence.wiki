@@ -5,3 +5,8 @@
 * Geofencing
 * LiveData
 * ぐるなびAPI(Keyは削除済み)
+
+## お借りしたOSS
+* butterknife
+* okhttp3
+* gson
