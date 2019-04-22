@@ -4,4 +4,4 @@
 * FusedLocationProviderClient
 * Geofencing
 * LiveData
-* ぐるなびAPI(リモートリポジトリにKeyは上げてません)
+* ぐるなびAPI(Keyは削除済み)
